@@ -1,6 +1,9 @@
 library(dplyr)
 library(readr)
 
+
+# Analysis of the relationship between categorical fish
+# Size and scale length
 fish_data <- read_csv("Gaeta_etal_CLC_data.csv")
 
 fish_data_cat <- fish_data |>
