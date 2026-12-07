@@ -4,7 +4,9 @@ library(readr)
 
 # Analysis of the relationship between categorical fish
 # Size and scale length
-fish_data <- read_csv("Gaeta_etal_CLC_data.csv")
+fish_data <- read_csv("Gaeta_etal_CLC_data.csv") 
 
 fish_data_cat <- fish_data |>
-  mutate(length_cat = ifelse(length > 300, "big", "small"))
+  mutate(length_cat = ifelse(length > 300, "big", "small")) |>
+  filter(scalelength >= 1)
+fish_data_cat
